@@ -1,7 +1,0 @@
-
-target/
-**/*.rs.bk
-.git
-.github
-Dockerfile
-.dockerignore
